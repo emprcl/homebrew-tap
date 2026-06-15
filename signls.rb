@@ -11,7 +11,7 @@ class Signls < Formula
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/emprcl/signls/releases/download/v0.8.1/signls_0.8.1_darwin_amd64.tar.gz"
-      sha256 "37c8c539c005d3fc6c8b7427723a639965fdfc4c41cab99db86884759b3837a2"
+      sha256 "942dace512ffd2cfb90a4783d5490717da28655c0d6222468fbf9263c23f41a9"
 
       define_method(:install) do
         bin.install "signls"
@@ -19,7 +19,7 @@ class Signls < Formula
     end
     if Hardware::CPU.arm?
       url "https://github.com/emprcl/signls/releases/download/v0.8.1/signls_0.8.1_darwin_arm64.tar.gz"
-      sha256 "b6e9078b940420c7204074396ac8b2ddf21765f5eb8476ac33f0c7df38ad8c3b"
+      sha256 "40088c389fbfecfcfd5780761b271188f34daa1dd8e7b0bae12a58f9d472c42e"
 
       define_method(:install) do
         bin.install "signls"
@@ -30,14 +30,14 @@ class Signls < Formula
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
       url "https://github.com/emprcl/signls/releases/download/v0.8.1/signls_0.8.1_linux_amd64.tar.gz"
-      sha256 "7805e37fe54c9990547b7f8d15ae186e08daf7e0393890a9cabed5928e8c09da"
+      sha256 "3766aa0e732fad73e225e7ba2edee46af6bfedb67608bdc22eea8c5cc2138f8c"
       define_method(:install) do
         bin.install "signls"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://github.com/emprcl/signls/releases/download/v0.8.1/signls_0.8.1_linux_arm64.tar.gz"
-      sha256 "4f25acc3110fbd10ff7262a9c325a19f41d2527e1aadfd3ba10e479b031d33a9"
+      sha256 "0292e9cbf21433bd77f4c0167d973405f1305d5e8e8bc79b710dd68712239480"
       define_method(:install) do
         bin.install "signls"
       end
