@@ -5,21 +5,21 @@
 class Spor < Formula
   desc "Simple, automatic versioning tool for exploratory work"
   homepage "https://github.com/emprcl/spor"
-  version "0.3.0"
+  version "0.3.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/emprcl/spor/releases/download/v0.3.0/spor_0.3.0_darwin_amd64.tar.gz"
-      sha256 "18f554d857746f0d15ec132c3e05f783c2482a79888bb0379c2341b4e4c60340"
+      url "https://github.com/emprcl/spor/releases/download/v0.3.1/spor_0.3.1_darwin_amd64.tar.gz"
+      sha256 "fa6ef694e8ef566b402cb3f0a2b551a3982887157abf24c3604b759b012441b9"
 
       define_method(:install) do
         bin.install "spor"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/emprcl/spor/releases/download/v0.3.0/spor_0.3.0_darwin_arm64.tar.gz"
-      sha256 "52d5f534a17145950d6a2f1c89071cca6bee69f95e30077c68cbbc2608363e76"
+      url "https://github.com/emprcl/spor/releases/download/v0.3.1/spor_0.3.1_darwin_arm64.tar.gz"
+      sha256 "3d9709e593cb290648e10b7624773ca93efdb6e483de2d1591c14e63b100803d"
 
       define_method(:install) do
         bin.install "spor"
@@ -29,15 +29,15 @@ class Spor < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/emprcl/spor/releases/download/v0.3.0/spor_0.3.0_linux_amd64.tar.gz"
-      sha256 "ac05fc955b98a113d9a165187dddb7479c5170785d35e794e2ba28697487f223"
+      url "https://github.com/emprcl/spor/releases/download/v0.3.1/spor_0.3.1_linux_amd64.tar.gz"
+      sha256 "81ab4a693b9247ba016dd4ab220f9f7c8b648a85090cedb575b7aeec42d0ee1e"
       define_method(:install) do
         bin.install "spor"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/emprcl/spor/releases/download/v0.3.0/spor_0.3.0_linux_arm64.tar.gz"
-      sha256 "939c552002585b8ba2ed0d557f7699c4d2196dac71346537b563396faf84f613"
+      url "https://github.com/emprcl/spor/releases/download/v0.3.1/spor_0.3.1_linux_arm64.tar.gz"
+      sha256 "c2277c409f0acefff53e256898e510d04db76539854b4dd428741d1e5b762f1f"
       define_method(:install) do
         bin.install "spor"
       end
