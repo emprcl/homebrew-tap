@@ -5,21 +5,21 @@
 class Signls < Formula
   desc "Non-linear, generative MIDI sequencer for the terminal"
   homepage "https://empr.cl/signls/"
-  version "0.8.1"
+  version "0.9.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/emprcl/signls/releases/download/v0.8.1/signls_0.8.1_darwin_amd64.tar.gz"
-      sha256 "942dace512ffd2cfb90a4783d5490717da28655c0d6222468fbf9263c23f41a9"
+      url "https://github.com/emprcl/signls/releases/download/v0.9.0/signls_0.9.0_darwin_amd64.tar.gz"
+      sha256 "98449aee9819a4dcbc245069e9bd0608a7f3b1b5ca5f7bee4b5299ef232c9e1d"
 
       define_method(:install) do
         bin.install "signls"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/emprcl/signls/releases/download/v0.8.1/signls_0.8.1_darwin_arm64.tar.gz"
-      sha256 "40088c389fbfecfcfd5780761b271188f34daa1dd8e7b0bae12a58f9d472c42e"
+      url "https://github.com/emprcl/signls/releases/download/v0.9.0/signls_0.9.0_darwin_arm64.tar.gz"
+      sha256 "949ca9a6cb725487f09f6a67edcc8360a0a02cd82ac2fc8c08a86b8ebd41b8a5"
 
       define_method(:install) do
         bin.install "signls"
@@ -29,15 +29,15 @@ class Signls < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/emprcl/signls/releases/download/v0.8.1/signls_0.8.1_linux_amd64.tar.gz"
-      sha256 "3766aa0e732fad73e225e7ba2edee46af6bfedb67608bdc22eea8c5cc2138f8c"
+      url "https://github.com/emprcl/signls/releases/download/v0.9.0/signls_0.9.0_linux_amd64.tar.gz"
+      sha256 "5fbdc844aa3eecccf509677dcb9c3992b12a8944b5c6a1cf67cb3396c163154c"
       define_method(:install) do
         bin.install "signls"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/emprcl/signls/releases/download/v0.8.1/signls_0.8.1_linux_arm64.tar.gz"
-      sha256 "0292e9cbf21433bd77f4c0167d973405f1305d5e8e8bc79b710dd68712239480"
+      url "https://github.com/emprcl/signls/releases/download/v0.9.0/signls_0.9.0_linux_arm64.tar.gz"
+      sha256 "1854d332a9c531ab38d787dc632ac199690fc3ab7ecb0c97ff6ccd64d1a458a6"
       define_method(:install) do
         bin.install "signls"
       end
