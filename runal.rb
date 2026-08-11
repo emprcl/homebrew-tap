@@ -5,21 +5,21 @@
 class Runal < Formula
   desc "Text-based creative coding environment for the terminal"
   homepage "https://empr.cl/runal/"
-  version "0.12.0"
+  version "0.13.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/emprcl/runal/releases/download/v0.12.0/runal_0.12.0_darwin_amd64.tar.gz"
-      sha256 "a6bed8d36bdc2aa2b52c59e7d502952c2c08a7721565bdf48d7b57c1510c9ef9"
+      url "https://github.com/emprcl/runal/releases/download/v0.13.0/runal_0.13.0_darwin_amd64.tar.gz"
+      sha256 "f6fa1ec0fcebddb497bc3987c87cc63b01951d0ee0bfd5b0fee1aa44221ce00e"
 
       define_method(:install) do
         bin.install "runal"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/emprcl/runal/releases/download/v0.12.0/runal_0.12.0_darwin_arm64.tar.gz"
-      sha256 "24308838b4dbe6aec4e491c04260d5c628e306bbe7d0a6f6b227769f6cd1996a"
+      url "https://github.com/emprcl/runal/releases/download/v0.13.0/runal_0.13.0_darwin_arm64.tar.gz"
+      sha256 "7cc07abbff0fcf5c44e0208010b7c48325cfe9b739db74a8311c615a63994f35"
 
       define_method(:install) do
         bin.install "runal"
@@ -29,22 +29,22 @@ class Runal < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/emprcl/runal/releases/download/v0.12.0/runal_0.12.0_linux_amd64.tar.gz"
-      sha256 "2ac8d767546a6e1a4b9512b727a4984d0942336e0a0c08e977da1c943335f9c0"
+      url "https://github.com/emprcl/runal/releases/download/v0.13.0/runal_0.13.0_linux_amd64.tar.gz"
+      sha256 "36b7017631b5a2a02e0c25617186acd19b407bb3cd8befb4daa7390df8e8fc70"
       define_method(:install) do
         bin.install "runal"
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/emprcl/runal/releases/download/v0.12.0/runal_0.12.0_linux_armv6.tar.gz"
-      sha256 "a567f0eb6dccbb32df50f372549ebecbcce7494000b1a5482088ba75c69dde97"
+      url "https://github.com/emprcl/runal/releases/download/v0.13.0/runal_0.13.0_linux_armv6.tar.gz"
+      sha256 "bd04b20e1a7dd23b2532d67de4ebd5694719cea1b1333f96887c30d14da3894b"
       define_method(:install) do
         bin.install "runal"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/emprcl/runal/releases/download/v0.12.0/runal_0.12.0_linux_arm64.tar.gz"
-      sha256 "9b2aaa805c6c8c1bef3d5905aad49af47a47654dd800c4a2eda5f5fef1f642d3"
+      url "https://github.com/emprcl/runal/releases/download/v0.13.0/runal_0.13.0_linux_arm64.tar.gz"
+      sha256 "bf001f9cf7d5459f9b7a8172042deb44b62ea859c66af0ce025b5681401c8d6b"
       define_method(:install) do
         bin.install "runal"
       end
